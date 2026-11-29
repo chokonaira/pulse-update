@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-11-28",
+ "latest": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-29",
+   "headline": "Agents shift bottlenecks while Anthropic's safety branding is challenged",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 13
+  },
   {
    "date": "2026-11-28",
    "headline": "Trust in AI labs, research and agents is strained",
