@@ -1,0 +1,774 @@
+{
+ "schema": 1,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T03:49:53Z",
+ "title": "Pulse",
+ "timezone": "Europe/Berlin",
+ "window": {
+  "start": "2026-10-31",
+  "end": "2026-11-30",
+  "days": 30
+ },
+ "overview": {
+  "headline": "Review, safety scrutiny and eval gaps dominate today",
+  "bullets": [
+   "Coding agents: Harvard researchers find the bottleneck has moved from writing code to reviewing it, and developers report fatigue and piling merge requests.",
+   "AI safety: a coalition says Anthropic is not a safe AI company, challenging its safety branding just ahead of its IPO.",
+   "AI evals: the decentralized Crowd-v1.5 model scores near random-guess baselines, and malicious GGUF model files have reached 2,400 victims."
+  ]
+ },
+ "written_by": "claude",
+ "model": "claude-sonnet-5-5",
+ "engine": "v4.6.0",
+ "topics": [
+  {
+   "id": "ai-evals",
+   "name": "AI evals",
+   "query": "LLM benchmarks",
+   "status": "ok",
+   "summary": "Evaluation tooling is the steadiest signal this month: the UK AI Security Institute's Inspect and EleutherAI's lm-evaluation-harness remain the main open frameworks, both with large open issue backlogs. Community discussion that touches benchmarks is mostly indirect, such as a decentralized model scored against random-guess baselines. Most high-engagement threads are about LLM use and safety rather than evals proper.",
+   "stories": [
+    {
+     "headline": "Decentralized Crowd-v1.5 model scores near random on benchmarks",
+     "body": "A Reddit thread on Crowd-v1.5, a collaboratively trained model with no datacenter, drew 120 comments. A top critic noted that random guessing gives 25% on MMLU, HellaSwag and ARC-Easy, 50% on Winogrande and PIQA, and 0% on LAMBADA, and the model does no better than that. Readers back the goal of decentralized training but say the training approach is clearly not working yet.",
+     "quote": {
+      "text": "I think you're doing great work and I believe in decentralized training, but something is clearly not working with your approach.",
+      "who": "u/thelina86 on r/LocalLLaMA",
+      "count": "49 upvotes",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/19tc7vhlapyxx/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "Crowd-v1.5 - The collaborative & datacenter-less LLM",
+       "count": "120 comments",
+       "date": "2026-11-28",
+       "heat": 0.5
+      }
+     ],
+     "heat": 0.5
+    },
+    {
+     "headline": "Inspect and lm-evaluation-harness remain core open eval frameworks",
+     "body": "Inspect, built by the UK AI Security Institute, has 3.4K stars and 547 open issues. EleutherAI's lm-evaluation-harness, a few-shot evaluation framework, has 15K stars and 1,427 open issues, and its README lists a September 2026 plugins update for model backends. Large issue backlogs show heavy use and a lot of unfinished work.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+       "source": "github",
+       "label": "GitHub",
+       "title": "UKGovernmentBEIS/inspect_ai (3.4K stars) - 547 open issues",
+       "count": "3.4k stars",
+       "date": "2026-11-23",
+       "heat": 0.25
+      },
+      {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "source": "github",
+       "label": "GitHub",
+       "title": "EleutherAI/lm-evaluation-harness (15K stars) - 1427 open issues",
+       "count": "15k stars",
+       "date": "2026-11-30",
+       "heat": 0.75
+      }
+     ],
+     "heat": 0.75
+    },
+    {
+     "headline": "Malware-laden GGUF models on Hugging Face reached 2,400 victims",
+     "body": "A Malspark report says malicious GGUF model files, the format used by llama.cpp, hit 2,400 victims. One commenter says the exploit was in the chat template, not an inference engine bug or sandbox escape. Local model users are responding by only downloading from known quantizers.",
+     "quote": {
+      "text": "if it doesnt come from a known company, bartowski or unsloth it doesnt get downloaded, i figured this out years ago...",
+      "who": "u/woolcoxm on r/LocalLLaMA",
+      "count": "152 upvotes",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y80yjf/gguf_llm_models_with_hidden_malware_on_hugging/19tcca9gqhf0h/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+       "count": "319 points",
+       "date": "2026-11-28",
+       "heat": 0.792
+      }
+     ],
+     "heat": 0.792
+    },
+    {
+     "headline": "Proof Atlas ranks open math problems by LLM-assessed importance",
+     "body": "A site ranking open problems in mathematics by an LLM's judgment of their importance got 106 points and 56 comments on Hacker News. It is an example of using a model as the judge, which raises the usual question of how reliable that scoring is.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.proofatlas.ai/open-problems/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Top open problems in mathematics ranked by LLM-assessed importance",
+       "count": "106 points",
+       "date": "2026-11-25",
+       "heat": 0.458
+      }
+     ],
+     "heat": 0.458
+    }
+   ],
+   "patterns": [
+    "Benchmark scores are used as a sanity check: random-guess baselines expose models that are not learning.",
+    "Open eval tooling is mature but carries large issue backlogs.",
+    "Model-as-judge ideas keep appearing, with little discussion of validity."
+   ],
+   "watch": "Whether lm-evaluation-harness and Inspect shrink their open issue backlogs, and how plugin support develops.",
+   "pulse": [
+    0.0,
+    0.179,
+    0.357,
+    0.179,
+    0.212,
+    0.424,
+    0.212,
+    0.143,
+    0.359,
+    0.288,
+    0.073,
+    0.0,
+    0.0,
+    0.254,
+    0.509,
+    0.558,
+    0.821,
+    0.821,
+    0.394,
+    0.09,
+    0.249,
+    0.74,
+    1.0,
+    0.936,
+    0.673,
+    0.33,
+    0.486,
+    0.929,
+    0.878,
+    0.795
+   ],
+   "pulse_peak": "2026-11-28",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "2 items, 17,926 stars, 1,974 open issues/PRs"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 2,732 points, 980 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "5 threads, 985 upvotes, 395 comments"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "ok",
+     "detail": "5 papers"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    }
+   ],
+   "counts": {
+    "items": 24,
+    "sources": 4
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "ai-safety",
+   "name": "AI safety",
+   "query": "AI safety",
+   "status": "ok",
+   "summary": "AI safety debate this month centered on Anthropic's safety branding just before its IPO, and on a mood of anxiety in the r/ControlProblem community. Hiring at safety nonprofits like FAR.AI is leaning toward frontier safety, governance and loss-of-control roles. Web and YouTube coverage was unavailable this run, so the picture leans on Hacker News, Reddit and job listings.",
+   "stories": [
+    {
+     "headline": "Coalition challenges Anthropic's safety branding ahead of IPO",
+     "body": "A broad coalition of scientists, legal scholars and tech leaders published a statement saying Anthropic is not a safe AI company, aimed at its safety branding before the IPO. Separately, a Yahoo Finance story says Anthropic reported that a key AI safety alarm had been triggered days before the listing. Together they put the company's safety claims under public scrutiny at a sensitive moment.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "\"Anthropic Is Not a Safe AI Company\", Coalition Challenges Anthropic Safety",
+       "count": "149 points",
+       "date": "2026-11-18",
+       "heat": 0.773
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO",
+       "count": "15 points",
+       "date": "2026-11-11",
+       "heat": 0.591
+      }
+     ],
+     "heat": 0.773
+    },
+    {
+     "headline": "Riemann Hypothesis result stirs fear and skepticism on r/ControlProblem",
+     "body": "A thread claims the Riemann Hypothesis, a famous unsolved math problem, has fallen, and that it was long named as a warning sign for dangerously advanced AI. Reactions split between dread and resignation, and some accuse Yudkowsky of calling it a canary only after the fact.",
+     "quote": {
+      "text": "Yudkowsky is calling it a canary in the coalmine after the fact. The Riemann Hypothesis was never called this before. This is intellectual dishonesty and a desperate attempt to remain relevant.",
+      "who": "u/garg on r/ControlProblem",
+      "count": "23 upvotes",
+      "url": "https://www.reddit.com/r/ControlProblem/comments/1y20wfr/the_riemann_hypothesis_has_fallen_for_decades_it/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/ControlProblem/comments/1y20wfr/the_riemann_hypothesis_has_fallen_for_decades_it/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "The Riemann Hypothesis has fallen. For decades, it was the math result that had been named, in advance, as the obvious coal mine canary…",
+       "count": "179 upvotes",
+       "date": "2026-11-21",
+       "heat": 0.708
+      }
+     ],
+     "heat": 0.708
+    },
+    {
+     "headline": "Engineers describe turning into AI doomers",
+     "body": "A popular r/ControlProblem post traces a path from software engineer to AI scientist to doomer. Commenters say it is a common path for people who study the field closely, and point readers to PauseAI and ControlAI for activism.",
+     "quote": {
+      "text": "Most people have not tried AI, or tried it once in 2023 and were unimpressed - but more and more are realising how dangerous things are and pushing for safety.",
+      "who": "u/RKAMRR on r/ControlProblem",
+      "count": "30 upvotes",
+      "url": "https://reddit.com/r/ControlProblem/comments/1xt08lj/from_software_engineer_to_ai_scientist_to_doomer/19sg28vji6zpc/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/ControlProblem/comments/1xt08lj/from_software_engineer_to_ai_scientist_to_doomer/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "From Software Engineer to AI Scientist to Doomer",
+       "count": "64 upvotes",
+       "date": "2026-11-10",
+       "heat": 0.375
+      }
+     ],
+     "heat": 0.375
+    },
+    {
+     "headline": "FAR.AI hires frontier safety and governance leads",
+     "body": "The non-profit safety institute opened roles including Governance Lead in Washington DC, Loss of Control Lead and Head of Engineering under a Frontier Safety banner. Other openings cover deception research and GPU cluster infrastructure. The mix suggests safety organizations are scaling up both policy and technical work.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://jobs.ashbyhq.com/far.ai/e003adfd-3208-4f07-b58b-c36a0f709de6",
+       "source": "jobs",
+       "label": "Jobs",
+       "title": "Governance Lead (Frontier Safety)",
+       "count": "1 open role",
+       "date": "2026-11-25",
+       "heat": 0.5
+      },
+      {
+       "url": "https://jobs.ashbyhq.com/far.ai/944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15",
+       "source": "jobs",
+       "label": "Jobs",
+       "title": "Loss of Control Lead (Frontier Safety)",
+       "count": "1 open role",
+       "date": "2026-11-19",
+       "heat": 0.5
+      },
+      {
+       "url": "https://jobs.ashbyhq.com/far.ai/67519d2f-da83-4dc2-9d98-d89a1454f44f",
+       "source": "jobs",
+       "label": "Jobs",
+       "title": "Head of Engineering (Frontier Safety)",
+       "count": "1 open role",
+       "date": "2026-11-11",
+       "heat": 0.5
+      }
+     ],
+     "heat": 0.5
+    },
+    {
+     "headline": "Harvard AI safety seminar draws Hacker News attention",
+     "body": "The course page for Harvard CS 2881R on AI safety reached the Hacker News front page with 83 points. It shows academic interest in teaching the topic formally.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://boazbk.github.io/mltheoryseminar/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Harvard CS 2881R AI Safety",
+       "count": "83 points",
+       "date": "2026-11-22",
+       "heat": 0.682
+      }
+     ],
+     "heat": 0.682
+    }
+   ],
+   "patterns": [
+    "Anxiety and resignation dominate r/ControlProblem, with commenters split between alarm and doubt about the claims.",
+    "Commenters keep asking for concrete mechanisms: one says proposals are always 'we should' and never 'how'.",
+    "Trust in lab safety claims is being tested publicly as Anthropic nears its IPO.",
+    "Hiring is shifting toward frontier safety, governance and deception research."
+   ],
+   "watch": "How Anthropic responds to the coalition's challenge and the safety alarm as its IPO proceeds.",
+   "pulse": [
+    0.0,
+    0.075,
+    0.225,
+    0.3,
+    0.225,
+    0.075,
+    0.0,
+    0.0,
+    0.115,
+    0.491,
+    0.712,
+    0.411,
+    0.075,
+    0.346,
+    0.691,
+    0.421,
+    0.302,
+    0.742,
+    1.0,
+    0.818,
+    0.778,
+    0.787,
+    0.486,
+    0.255,
+    0.328,
+    0.481,
+    0.439,
+    0.278,
+    0.155,
+    0.052
+   ],
+   "pulse_peak": "2026-11-19",
+   "coverage": [
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 2,740 points, 1,334 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 2,480 upvotes, 1,073 comments"
+    },
+    {
+     "source": "jobs",
+     "label": "Jobs",
+     "state": "ok",
+     "detail": "23 open roles, 9 new in the L30"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "10 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    },
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "empty",
+     "detail": "nothing found"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 4
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "coding-agents",
+   "name": "Coding agents",
+   "query": "AI coding agents",
+   "status": "ok",
+   "summary": "Coding agents now write code about as well as experienced developers, and the pain has moved to review, coordination and keeping many parallel sessions healthy. This month's discussion is about workflow and resource costs rather than new capabilities.",
+   "stories": [
+    {
+     "headline": "Harvard researchers find agents shifted the bottleneck to code review",
+     "body": "Harvard researchers report that AI coding agents moved the bottleneck in software work from writing code to reviewing it. The Hacker News thread drew 334 points and 471 comments. Experienced developers say they now mostly review, and some find the agent catches issues better than they do. Others dislike spending all day reviewing AI-written code, and worry about merge requests that pile up.",
+     "quote": {
+      "text": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do.",
+      "who": "alkonaut on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50543695"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+       "count": "334 points",
+       "date": "2026-11-17",
+       "heat": 0.958
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50544119",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "news.ycombinator.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.958
+    },
+    {
+     "headline": "Parallel agent sessions strain Macs and compile times",
+     "body": "A Claude Code user running many agents in separate git worktrees (full checkouts of a repo) found macOS Spotlight indexing was eating CPU and disk. Excluding project directories fixed it, and commenters suggested a `.metadata_never_index` file and warned that agent tools often put checkouts in hidden home folders. A separate thread on Rust as the best language for the AI era found users complaining that running many sessions at once makes compilation and resource use heavy.",
+     "quote": {
+      "text": "Dropping an empty `.metadata_never_index` file into the parent directory handles this automatically so you don't have to fiddle with system settings each time.",
+      "who": "u/Saver411 on r/ClaudeCode",
+      "count": "25 upvotes",
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y8cfvs/psa_for_agentic_coding_on_macos_exclude_your/19td9y05cyzfo/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/ClaudeCode/comments/1y8cfvs/psa_for_agentic_coding_on_macos_exclude_your/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "PSA for agentic coding on macOS: exclude your project dirs from Spotlight (it was eating my CPU and disk)",
+       "count": "10 comments",
+       "date": "2026-11-29",
+       "heat": 0.042
+      },
+      {
+       "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1xuber5/im_starting_to_think_rust_is_the_best_language/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "I'm starting to think Rust is the best language for the AI coding era",
+       "count": "106 upvotes",
+       "date": "2026-11-12",
+       "heat": 0.958
+      }
+     ],
+     "heat": 0.958
+    },
+    {
+     "headline": "Agents optimize locally and erode overall architecture, developers say",
+     "body": "A r/ChatGPTCoding thread argues the biggest weakness of coding agents is local optimization at the expense of global coherence. Many replies say this is an old collaboration problem that AI just surfaces faster. A related arXiv paper looks at how coding agents shape software architecture.",
+     "quote": {
+      "text": "It's funny you mention that, this isn't just an AI issue, it's a Collaboration issue. I used to work in the construction industry and sometimes it's like dejavu.",
+      "who": "u/Bavwu on r/ChatGPTCoding",
+      "count": "10 upvotes",
+      "url": "https://reddit.com/r/ChatGPTCoding/comments/1y1p5do/the_biggest_problem_ive_found_with_ai_coding/19sykm7cs9o8x/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y1p5do/the_biggest_problem_ive_found_with_ai_coding/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "The biggest problem I've found with AI coding agents: Local optimization vs. global coherence",
+       "count": "40 upvotes",
+       "date": "2026-11-21",
+       "heat": 0.542
+      },
+      {
+       "url": "https://arxiv.org/abs/2604.04990",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "AI Coding Agents Shape Software Architecture",
+       "count": "4 points",
+       "date": "2026-11-27",
+       "heat": 0.458
+      }
+     ],
+     "heat": 0.542
+    },
+    {
+     "headline": "Solo builder hits verification paralysis after a year with five agents",
+     "body": "A solo developer describes ending up with 30+ projects, five coding agents and sprawling worktrees, and struggling to verify it all. Commenters say generating code is now nearly free but maintenance debt is not. One suggests consolidating repos onto a single headless Ubuntu box.",
+     "quote": {
+      "text": "Thirty projects and five agents is basically running an imaginary enterprise with zero paying users. AI drops the cost of generating code to zero, but maintenance debt is still full price.",
+      "who": "u/Saver411 on r/ChatGPTCoding",
+      "count": "7 upvotes",
+      "url": "https://reddit.com/r/ChatGPTCoding/comments/1y6qp2v/1_year_of_solobuilding_with_ai_left_me_with_30/19t9q3u08dflw/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6qp2v/1_year_of_solobuilding_with_ai_left_me_with_30/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "1 year of solo-building with AI left me with 30+ projects, 5 coding agents, worktree sprawl, and enterprise-level verification paralysis.…",
+       "count": "14 upvotes",
+       "date": "2026-11-27",
+       "heat": 0.208
+      }
+     ],
+     "heat": 0.208
+    },
+    {
+     "headline": "ClawDOS puts a coding agent on DOS machines",
+     "body": "ClawDOS is an AI coding agent that runs on DOS, and it reached 176 points on Hacker News. Commenters enjoy starting agents in odd environments and want agents for old Windows devices, mainly for debugging rather than development.",
+     "quote": {
+      "text": "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+      "who": "Tiberium on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50586705"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "http://ricapar.net/ClawDOS/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "ClawDOS, An AI coding agent for DOS",
+       "count": "176 points",
+       "date": "2026-11-21",
+       "heat": 0.875
+      }
+     ],
+     "heat": 0.875
+    }
+   ],
+   "patterns": [
+    "The constraint has moved from writing code to reviewing, verifying and maintaining it.",
+    "Running many parallel agents exposes hardware and tooling limits such as indexing, compilation and worktree sprawl.",
+    "Opinion splits on whether agent problems are new or just familiar team-collaboration issues made faster."
+   ],
+   "watch": "Watch whether review tooling and sandboxing for agents become the main focus, as hinted by the active threads on agent sandboxing and review load.",
+   "pulse": [
+    0.269,
+    0.09,
+    0.179,
+    0.536,
+    0.631,
+    0.822,
+    1.0,
+    0.541,
+    0.448,
+    0.874,
+    0.967,
+    0.843,
+    0.577,
+    0.419,
+    0.59,
+    0.685,
+    0.533,
+    0.445,
+    0.48,
+    0.638,
+    0.885,
+    0.954,
+    0.844,
+    0.377,
+    0.164,
+    0.534,
+    0.776,
+    0.661,
+    0.311,
+    0.056
+   ],
+   "pulse_peak": "2026-11-07",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "2 items, 65 reactions, 70 comments"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 562 points, 527 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 463 upvotes, 356 comments"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "ok",
+     "detail": "10 papers"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "9 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 5
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  }
+ ],
+ "rising": {
+  "domain": "AI",
+  "outcome": "ok",
+  "weak_signal": null,
+  "items": [
+   {
+    "rank": 1,
+    "topic": "AI-generated Open Source",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 2,022 native interactions. All AI-generated code should be Open Source",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "1.3k points"
+     }
+    ],
+    "comment": "In the United States the Copyright Office actually has guidance on this that I feel most people aren’t aware of.\nhttps://www.copyright.gov/ai/Copyright-and-Artificial-Intell...\nAn excerpt, with...\" - jrmg",
+    "evidence": [
+     "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+     "https://brownstone.org/articles/the-near-coup-at-nvidia-and-the-war-on-open-source-ai/",
+     "https://twitter.com/theallinpod/status/2123994998156722681",
+     "https://github.com/taoeffect/dez"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 2,
+    "topic": "AI 40 years",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 2,172 native interactions. AI is forcing us to pay off 40 years of technical debt",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "1.4k points"
+     }
+    ],
+    "comment": "I hope some of these backdoors and/or 0-days being kept under wraps by nation states or corporate espionage companies (Pegasus et al) are being found incidentally through all this.\nIt’s...\" - Arbortheus",
+    "evidence": [
+     "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+     "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+     "https://www.gartner.com/en/articles/ai-agent-reality-check",
+     "https://www.echr.coe.int/w/romanian-lawyer-barred-for-two-years-from-representing-applicants-before-the-court-over-unverified-ai-generated-citations"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 3,
+    "topic": "Postman silently auto-installs AI API",
+    "momentum": "building",
+    "why": "1 evidence item on Hacker News generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "1.5k points"
+     }
+    ],
+    "comment": "It's a shame what happened to Postman. It started as an excellent little developer tool for testing APIs. Then for some reason they raised over $400M in funding and hired 1,500+ employees, for...\" - pants2",
+    "evidence": [
+     "https://github.com/postmanlabs/postman-app-support/issues/14370"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 4,
+    "topic": "Researchers AI 7.5x",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 998 native interactions. Researchers make AI text generation up to 7.5x faster without changing output",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "485 points"
+     }
+    ],
+    "comment": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\"...\" - alkonaut",
+    "evidence": [
+     "https://arxiv.org/abs/2611.33896",
+     "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+     "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+     "https://www.anthropic.com/research/how-researchers-use-claude"
+    ],
+    "corroboration": 1
+   }
+  ]
+ }
+}
