@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "headline": "Labs face safety scrutiny as coding review burden grows",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 13
+  },
   {
    "date": "2026-12-02",
    "headline": "Labs face scrutiny as agents shift work to review",
