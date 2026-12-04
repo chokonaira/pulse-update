@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-03",
+ "latest": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "headline": "Safety pauses and code review dominate today's AI news",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 12
+  },
   {
    "date": "2026-12-03",
    "headline": "Labs face safety scrutiny as coding review burden grows",
