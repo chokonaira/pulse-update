@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-05",
+ "latest": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "headline": "Labs pause releases as trust in AI claims wobbles",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 13
+  },
   {
    "date": "2026-12-05",
    "headline": "Labs pause releases as coding review burden grows",
