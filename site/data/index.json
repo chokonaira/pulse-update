@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-06",
+ "latest": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "headline": "California sues OpenAI as agent oversight strains",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 15
+  },
   {
    "date": "2026-12-06",
    "headline": "Labs pause releases as trust in AI claims wobbles",
