@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-09",
+ "latest": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "headline": "AI safety moves into courts as agent review lags",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 14
+  },
   {
    "date": "2026-12-09",
    "headline": "AI safety turns to law as agents lengthen tasks",
