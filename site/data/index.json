@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-11",
+ "latest": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "headline": "Safety oversight advances as coding agents shift work to review",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 15
+  },
   {
    "date": "2026-12-11",
    "headline": "Safety politics heat up as coding agents mature",
