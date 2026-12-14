@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "headline": "AI safety moves into policy as agents gain ground",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 13
+  },
   {
    "date": "2026-12-13",
    "headline": "Safety policy moves fast while agents strain review",

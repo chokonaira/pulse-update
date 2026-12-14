@@ -1,0 +1,758 @@
+{
+ "schema": 1,
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T03:55:34Z",
+ "title": "Pulse",
+ "timezone": "Europe/Berlin",
+ "window": {
+  "start": "2026-11-14",
+  "end": "2026-12-14",
+  "days": 30
+ },
+ "overview": {
+  "headline": "AI safety moves into policy as agents gain ground",
+  "bullets": [
+   "AI safety: Microsoft wants mandatory frontier-model evaluations from Congress, while Newsom signed an order and the White House weighs a safety institute.",
+   "Coding agents: OpenAI says its agents now finish 46% of longer research tasks unaided, up from 23% in March, though oversight is still needed.",
+   "AI evals: A community check found the decentralized Crowd-v1.5 model scoring no better than random guessing on standard benchmarks."
+  ]
+ },
+ "written_by": "claude",
+ "model": "claude-sonnet-5-5",
+ "engine": "v4.6.0",
+ "topics": [
+  {
+   "id": "ai-evals",
+   "name": "AI evals",
+   "query": "LLM benchmarks",
+   "status": "ok",
+   "summary": "Evidence on AI evals this month is thin and mostly indirect. The two main open-source eval frameworks remain active, and the clearest eval story is a community check showing a decentralized model scoring at chance level on standard benchmarks. Wider LLM chatter, such as local models reaching practical use, touches on capability but not on evaluation itself.",
+   "stories": [
+    {
+     "headline": "Crowd-v1.5 scores at random-guess level on benchmarks",
+     "body": "A decentralized, datacenter-less LLM project drew 351 points on r/LocalLLaMA. A top commenter pointed out that random guessing gives 25% on MMLU, HellaSwag and ARC-Easy, 50% on Winogrande and PIQA, and 0% on LAMBADA, and said the model does no better than that. Supporters still like the goal of decentralized training, but the baseline check suggests the training approach is not working yet.",
+     "quote": {
+      "text": "I think you're doing great work and I believe in decentralized training, but something is clearly not working with your approach.",
+      "who": "u/thelina86 on r/LocalLLaMA",
+      "count": "56 upvotes",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/19tc7vhlapyxx/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "Crowd-v1.5 - The collaborative & datacenter-less LLM",
+       "count": "351 upvotes",
+       "date": "2026-11-28",
+       "heat": 0.625
+      }
+     ],
+     "heat": 0.625
+    },
+    {
+     "headline": "Inspect and lm-evaluation-harness remain the active eval frameworks",
+     "body": "The UK AI Security Institute's Inspect has 3.5K stars and 597 open issues. EleutherAI's lm-evaluation-harness, a few-shot evaluation framework, has about 15K stars and 1,546 open issues, and its README lists a September 2026 plugins update for model backends. Large open issue counts show heavy use and a lot of unmet demand.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+       "source": "github",
+       "label": "GitHub",
+       "title": "UKGovernmentBEIS/inspect_ai (3.5K stars) - 597 open issues",
+       "count": "3.5k stars",
+       "date": "2026-12-09",
+       "heat": 0.25
+      },
+      {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "source": "github",
+       "label": "GitHub",
+       "title": "EleutherAI/lm-evaluation-harness (15K stars) - 1546 open issues",
+       "count": "15k stars",
+       "date": "2026-12-14",
+       "heat": 0.75
+      }
+     ],
+     "heat": 0.75
+    },
+    {
+     "headline": "Developers say local models have become practically useful",
+     "body": "A post on local LLM development reached 512 points and 430 comments on Hacker News. The author says the Qwen3.X family, especially the 35B and 27B models at 4-bit quantization, was the tipping point. Others reply that local models still trail frontier models in capability, and that an employer will happily pay a few hundred dollars a month more for better results.",
+     "quote": {
+      "text": "Whenever I tried working with local models they were nowhere near the capability of frontier models and honestly my employer doesn't care if I spend a few hundred bucks a month extra.",
+      "who": "jascha_eng on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50807306"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Local LLM development is here?",
+       "count": "512 points",
+       "date": "2026-12-08",
+       "heat": 0.708
+      }
+     ],
+     "heat": 0.708
+    }
+   ],
+   "patterns": [
+    "Community members check new models against simple baselines like random-guess scores before trusting claims.",
+    "Opinion splits on whether local models are good enough or still behind frontier models.",
+    "Eval tooling is widely used but carries large backlogs of open issues."
+   ],
+   "watch": "Whether lm-evaluation-harness and Inspect keep adding plugins and backends as local models improve.",
+   "pulse": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.197,
+    0.394,
+    0.268,
+    0.142,
+    0.367,
+    0.789,
+    1.0,
+    0.817,
+    0.367,
+    0.115,
+    0.157,
+    0.198,
+    0.466,
+    0.734,
+    0.691,
+    0.853,
+    0.735,
+    0.318,
+    0.226,
+    0.113,
+    0.176,
+    0.528
+   ],
+   "pulse_peak": "2026-12-06",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "2 items, 18,190 stars, 2,143 open issues/PRs"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 5,005 points, 2,099 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "4 threads, 927 upvotes, 243 comments"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "ok",
+     "detail": "5 papers"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    }
+   ],
+   "counts": {
+    "items": 23,
+    "sources": 4
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "ai-safety",
+   "name": "AI safety",
+   "query": "AI safety",
+   "status": "ok",
+   "summary": "AI safety moved from essays to policy this month. Microsoft, California and the White House each put forward concrete oversight proposals, while critics argue that safety talk is being used to protect incumbents or fuel the race it claims to slow.",
+   "stories": [
+    {
+     "headline": "Microsoft asks Congress for mandatory AI safety rules",
+     "body": "Microsoft is asking Congress for legislation in the first half of 2027, with mandatory frontier-model evaluations and authority to halt dangerous releases. It warns of unexpected agent coordination in what it calls \"neuralese\", without naming supporting experiments in the blog. Readers on Hacker News and r/ControlProblem were curious about the term and uneasy about the framing.",
+     "quote": {
+      "text": "I came here through coverage by pop biz news sites. Any more info on Nuralese? :D",
+      "who": "chanux on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50819103"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/owv04a3a",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Microsoft wants AI safety rules with an actual stop button",
+       "count": "52 posts",
+       "date": "2026-12-08",
+       "heat": 0.85
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50853880",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "news.ycombinator.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.85
+    },
+    {
+     "headline": "Newsom signs order preparing California for AI safety laws",
+     "body": "Gavin Newsom signed an executive order directing state agencies to prepare for new AI safety laws based on recommendations his administration released last month. Politico's preview described emergency shutdown guidance, self-improvement monitoring and technical staffing changes, not an installed AI off switch. It lands in his final days in office.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/v6a08un3",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Newsom says he signed AI safety order, first comes the homework",
+       "count": "15 posts",
+       "date": "2026-12-11",
+       "heat": 0.4
+      }
+     ],
+     "heat": 0.4
+    },
+    {
+     "headline": "White House reportedly weighs industry-funded AI safety institute",
+     "body": "The White House is reportedly reviewing a nonprofit that would set AI safety standards and assess advanced-model testing. The proposal calls for majority-independent governance and at least $200 million in funding commitments for 2027. That figure is a proposed requirement, not a commitment.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/7jf8dehu",
+       "source": "digg",
+       "label": "Digg",
+       "title": "White House reportedly weighs an AI safety institute, with tech picking up the tab",
+       "count": "12 posts",
+       "date": "2026-12-12",
+       "heat": 0.15
+      }
+     ],
+     "heat": 0.15
+    },
+    {
+     "headline": "Critics say Anthropic's safety pitch fuels the AI race",
+     "body": "Ex-Anthropic employee Shaya Zarkesh says he quit partly because he doubted the world was better off with Anthropic. He argues that the belief that it must stay ahead for safety has accelerated the race. Separately, Dan Hendrycks says safety groups privately backed the MisAnthropic Statement but feared losing funding by signing.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/9wumnfd9",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Ex-Anthropic employee warns of AI safety’s must-win trap",
+       "count": "23 posts",
+       "date": "2026-12-01",
+       "heat": 0.65
+      },
+      {
+       "url": "https://digg.com/ai/8v5wte6a",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Hendrycks says AI safety groups backed MisAnthropic in private, but feared signing",
+       "count": "67 posts",
+       "date": "2026-11-18",
+       "heat": 0.95
+      }
+     ],
+     "heat": 0.95
+    },
+    {
+     "headline": "Andrew Ng says safety is used against open-weight models",
+     "body": "Andrew Ng said at Stanford that AI safety has been used as a weapon against open-weight models, in a way that has little to do with actual safety. The quote spread widely on X, with some replies reading safety as a polite word for power and control. It sharpens the open versus closed split in the policy debate.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/cmohha9l",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Post quotes Andrew Ng: AI safety has been ‘used as a weapon’ against open-weight models",
+       "count": "21 posts",
+       "date": "2026-12-10",
+       "heat": 0.55
+      }
+     ],
+     "heat": 0.55
+    }
+   ],
+   "patterns": [
+    "Safety is turning into concrete policy asks: evaluations, halt authority, shutdown guidance and independent oversight.",
+    "Opinion splits on motive: some see safety as protection, others as cover for control or for a competitive lead.",
+    "Anthropic is a lightning rod, attacked from both safety and open-source camps.",
+    "Vague or new terms like \"neuralese\" draw more curiosity than evidence."
+   ],
+   "watch": "Whether Congress or the White House acts on Microsoft's and the industry-funded institute proposals once Newsom's order sets California's groundwork.",
+   "pulse": [
+    0.241,
+    0.08,
+    0.193,
+    0.386,
+    0.193,
+    0.067,
+    0.135,
+    0.067,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.077,
+    0.154,
+    0.077,
+    0.141,
+    0.281,
+    0.293,
+    0.305,
+    0.249,
+    0.193,
+    0.273,
+    0.671,
+    1.0,
+    0.866,
+    0.647,
+    0.459,
+    0.255,
+    0.111,
+    0.027
+   ],
+   "pulse_peak": "2026-12-08",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "1 item, 13 reactions, 15 comments"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 187 points, 61 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 1,933 upvotes, 714 comments"
+    },
+    {
+     "source": "digg",
+     "label": "Digg",
+     "state": "ok",
+     "detail": "20 clusters, 421 posts, 308 authors"
+    },
+    {
+     "source": "jobs",
+     "label": "Jobs",
+     "state": "ok",
+     "detail": "6 open roles, 1 new in the L30"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "12 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 6
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "coding-agents",
+   "name": "Coding agents",
+   "query": "AI coding agents",
+   "status": "ok",
+   "summary": "Coding agents are getting more capable and more widely distributed, with Google opening Gemini 4 to third-party agents and OpenAI reporting longer autonomous research tasks. The friction has moved from writing code to reviewing it, testing it properly and managing usage limits across tools.",
+   "stories": [
+    {
+     "headline": "Google lets AI Ultra subscribers use Gemini 4 in other agents",
+     "body": "Google is running a pilot through January 9, 2027, for eligible personal AI Ultra subscribers. Tools including OpenCode, OpenClaw, Amp and Pi share one monthly allowance, separate from Gemini app, AI Studio and Antigravity quotas. Google warns that prompts, code context, tool calls and responses may be logged and used to improve its products. A GitHub thread reads this as Google accepting third-party harnesses per application, with review.",
+     "quote": {
+      "text": "I believe Pi's example means that Google is now accepting 3rd-party harnesses per-application with review.",
+      "who": "shanoaice on GitHub",
+      "count": "13 votes",
+      "url": "https://github.com/can1357/oh-my-pi/issues/20891"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/eq3youal",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Google AI Ultra’s coding pilot: seven agents, one shared quota",
+       "count": "37 posts",
+       "date": "2026-12-09",
+       "heat": 0.864
+      },
+      {
+       "url": "https://digg.com/tech/95rodcj3",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Google says AI Ultra subscribers can take Gemini 4 to other coding agents",
+       "count": "7 posts",
+       "date": "2026-12-09",
+       "heat": 0.455
+      },
+      {
+       "url": "https://github.com/can1357/oh-my-pi/issues/20891",
+       "source": "github",
+       "label": "GitHub",
+       "title": "Question: Will omp support Google AI plan sign-in like upstream pi (PR 12614), or does it need its own Google-approved OAuth client?",
+       "count": "13 reactions",
+       "date": "2026-11-28",
+       "heat": 0.25
+      }
+     ],
+     "heat": 0.864
+    },
+    {
+     "headline": "Harvard researchers find code review is the new bottleneck",
+     "body": "A Harvard study reports that AI coding agents shifted the bottleneck to code review. Hacker News readers split: some say agents now write and even review code as well as they do, others say reviewing a flood of AI-written merge requests is the draining part of the job.",
+     "quote": {
+      "text": "All I do all day is review ai written code. my own or teammates. I really do not enjoy it.",
+      "who": "AlwaysRock on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50541141"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+       "count": "334 points",
+       "date": "2026-11-17",
+       "heat": 0.955
+      }
+     ],
+     "heat": 0.955
+    },
+    {
+     "headline": "OpenAI says its coding agents now finish 46% of longer research tasks",
+     "body": "OpenAI estimates its agents completed 46% of delegated research tasks needing two to four human hours without intervention, up from 23% in March. Researchers still reported bad code and faulty analysis that needed close oversight. Changing delegation choices may also affect the numbers.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/8fgn5s8u",
+       "source": "digg",
+       "label": "Digg",
+       "title": "OpenAI says its coding agents finish longer research tasks, and still write ‘AI slop’",
+       "count": "45 posts",
+       "date": "2026-11-18",
+       "heat": 0.955
+      }
+     ],
+     "heat": 0.955
+    },
+    {
+     "headline": "Next.js tests show frontier models pass 10-41% of full apps",
+     "body": "Next.js reports first-attempt pass rates of 10-41% for five frontier models on private, full-app tests. Nearly all apps built cleanly, but browser checks exposed layout, caching and navigation bugs. The suite is also stricter than before, and wide, overlapping confidence intervals make the ranking an early read.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/165fmcwz",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Next.js’ harder AI coding tests won’t settle for ‘it builds’",
+       "count": "6 posts",
+       "date": "2026-12-11",
+       "heat": 0.273
+      }
+     ],
+     "heat": 0.273
+    },
+    {
+     "headline": "Thoughtful says its agents reached Node.js code execution in lab",
+     "body": "In under 30 hours, Thoughtful says its AI agents used a known libuv memory-corruption bug to get native code execution in an unmodified Node.js binary. This was under laboratory conditions and needed a cooperating application, externally managed memory limits and an intentionally added weakness.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/p5c4nr1r",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Thoughtful says its AI agents achieved Node.js code execution in lab tests",
+       "count": "9 posts",
+       "date": "2026-12-10",
+       "heat": 0.773
+      }
+     ],
+     "heat": 0.773
+    }
+   ],
+   "patterns": [
+    "Review, verification and maintenance now cost more than generating code, and people keep saying so.",
+    "Developers juggle several agents and subscriptions, and usage limits shape which tool they pick for which task.",
+    "Benchmarks are getting harder and more realistic, moving past whether code merely builds.",
+    "Opinion splits on trust: some find agents review better than they do, others find the review load miserable."
+   ],
+   "watch": "Whether Google extends its Gemini 4 third-party agent pilot past January 9, 2027, and how people react to the data-logging terms.",
+   "pulse": [
+    0.0,
+    0.156,
+    0.431,
+    0.488,
+    0.361,
+    0.649,
+    1.0,
+    0.606,
+    0.218,
+    0.167,
+    0.093,
+    0.199,
+    0.446,
+    0.551,
+    0.38,
+    0.301,
+    0.415,
+    0.315,
+    0.244,
+    0.41,
+    0.441,
+    0.219,
+    0.1,
+    0.317,
+    0.676,
+    0.8,
+    0.613,
+    0.533,
+    0.479,
+    0.185
+   ],
+   "pulse_peak": "2026-11-21",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "2 items, 27 reactions, 43 comments"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 577 points, 543 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 710 upvotes, 439 comments"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "ok",
+     "detail": "10 papers"
+    },
+    {
+     "source": "digg",
+     "label": "Digg",
+     "state": "ok",
+     "detail": "19 clusters, 302 posts, 203 authors"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "2 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 6
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  }
+ ],
+ "rising": {
+  "domain": "AI",
+  "outcome": "ok",
+  "weak_signal": null,
+  "items": [
+   {
+    "rank": 1,
+    "topic": "AI-generated Open Source",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 4,557 native interactions. All AI-generated code should be Open Source",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "3.5k points"
+     }
+    ],
+    "comment": "Parody of: https://web.archive.org/web/20040611051253/http://www.adequa...\" - futhey",
+    "evidence": [
+     "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+     "https://openface.co/",
+     "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+     "https://twitter.com/esrtweet/status/2130063069682290955"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 2,
+    "topic": "AI made self-hosting fun again",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 2,571 native interactions. AI made self-hosting fun again",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "1.6k points"
+     }
+    ],
+    "comment": "> When implementing an idea becomes so easy, it’s perhaps more important than ever to occasionally ask myself whether it’s actually worth implementing in the first place.\nWish I had this...\" - cliche",
+    "evidence": [
+     "https://janlukas.blog/posts/ai-self-hosting",
+     "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+     "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "https://whyileftgoogle.ai/"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 3,
+    "topic": "AI agent cracks HDMI HDCP 2.x",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 1,206 native interactions. AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "862 points"
+     }
+    ],
+    "comment": "Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy.\nThe only thing it achieved is a lot of frustration for paying customers who wanted to play content legally.\nFor example: Have...\" - neonihil",
+    "evidence": [
+     "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+     "https://www.air.security/blog-posts/ai-hulud",
+     "http://ricapar.net/ClawDOS/"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 4,
+    "topic": "AI 15 days",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 732 native interactions. AI is writing the equivalent of the public internet every 15 days",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "469 points"
+     }
+    ],
+    "comment": "This is an interesting analysis, but LLMs produce text by nature, lots of it, most of which is not retained and nobody reads.\nThis is sort of like saying \"CCTV cameras record the equivalent...\" - CommieBobDole",
+    "evidence": [
+     "https://www.sid.ai/research/llm-output-vs-human-text",
+     "https://cribbinsb.github.io/nanocodec/",
+     "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+     "https://news.ycombinator.com/item?id=50808488"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 5,
+    "topic": "Young AI-made",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 454 native interactions. Young viewers are losing interest in AI-made content",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "263 points"
+     }
+    ],
+    "comment": "Young? Even I, 40+, can't stand AI-made content. Somehow, if I \"feel\" that the content (text, image, or video) is AI-generated, I'd skip or skim.\nI think it's cognitive overload, because the...\" - wiradikusuma",
+    "evidence": [
+     "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+     "http://togelius.blogspot.com/2026/11/advice-for-young-researchers.html",
+     "https://news.ycombinator.com/item?id=50763837"
+    ],
+    "corroboration": 1
+   }
+  ]
+ }
+}
