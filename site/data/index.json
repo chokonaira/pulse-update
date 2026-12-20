@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-19",
+ "latest": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "headline": "Microsoft seeks AI safety law as agents multiply",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 15
+  },
   {
    "date": "2026-12-19",
    "headline": "AI safety moves from essays to policy",
