@@ -1,0 +1,790 @@
+{
+ "schema": 1,
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T03:47:16Z",
+ "title": "Pulse",
+ "timezone": "Europe/Berlin",
+ "window": {
+  "start": "2026-11-21",
+  "end": "2026-12-21",
+  "days": 30
+ },
+ "overview": {
+  "headline": "Safety rules take shape as local AI matures",
+  "bullets": [
+   "AI safety: Microsoft wants Congress to mandate frontier model testing with a halt power, while California and the White House prepare oversight steps.",
+   "Coding agents: Google is letting AI Ultra subscribers use Gemini 4 in seven third-party agents during a 30-day pilot ending January 9, 2027.",
+   "AI evals: A r/LocalLLaMA benchmark of Qwen4-35B-A3B quantizations drew 737 points, and commenters flagged Crowd-v1.5 scores as no better than chance."
+  ]
+ },
+ "written_by": "claude",
+ "model": "claude-sonnet-5-5",
+ "engine": "v4.6.0",
+ "topics": [
+  {
+   "id": "ai-evals",
+   "name": "AI evals",
+   "query": "LLM benchmarks",
+   "status": "ok",
+   "summary": "Evals this month are mostly practical and community-driven: people benchmark quantized local models themselves and call out models that score at chance. Core tooling like Inspect and the LM Evaluation Harness stays active but has large issue backlogs. Several top threads touch LLMs generally rather than benchmarks, so the strongest eval signal is from r/LocalLLaMA.",
+   "stories": [
+    {
+     "headline": "Community benchmarks Qwen4-35B-A3B quantizations on one GPU",
+     "body": "A r/LocalLLaMA user ran BF16, FP8, Strata and an Unsloth GGUF build of Qwen4-35B-A3B through the same benchmarks to show which quantized (compressed) version is worth running. The post drew 737 points and 186 comments. Readers thanked the author for the work and asked for more formats, such as nvfp4.",
+     "quote": {
+      "text": "Rich guy dedicates $16K GPU to ensure poor people know which quant to use. Thank you for your service.",
+      "who": "u/Smungus05 on r/LocalLLaMA",
+      "count": "558 upvotes",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1yedmpg/which_qwen435ba3b_should_you_run_i_tested_bf16/19tq0082b4oec/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/which_qwen435ba3b_should_you_run_i_tested_bf16/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "Which Qwen4-35B-A3B should you run? I tested BF16, FP8, Strata and a Unsloth GGUF on the same benchmarks",
+       "count": "737 upvotes",
+       "date": "2026-12-06",
+       "heat": 0.75
+      }
+     ],
+     "heat": 0.75
+    },
+    {
+     "headline": "Crowd-v1.5 decentralized LLM questioned over chance-level benchmark scores",
+     "body": "Crowd-v1.5 is a collaboratively trained model without a datacenter, and the community broadly backs the goal. Commenters pointed out that its benchmark results look no better than random guessing, which would be 25% on MMLU, HellaSwag and ARC-Easy, 50% on Winogrande and PIQA, and 0% on LAMBADA. The thread shows readers using baseline chance rates as a quick sanity check.",
+     "quote": {
+      "text": "I think you're doing great work and I believe in decentralized training, but something is clearly not working with your approach.",
+      "who": "u/thelina86 on r/LocalLLaMA",
+      "count": "56 upvotes",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/19tc7vhlapyxx/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "Crowd-v1.5 - The collaborative & datacenter-less LLM",
+       "count": "351 upvotes",
+       "date": "2026-11-28",
+       "heat": 0.583
+      }
+     ],
+     "heat": 0.583
+    },
+    {
+     "headline": "Local models reach a tipping point for development work",
+     "body": "A blog post on local LLM development reached 516 points and 431 comments on Hacker News. The author says Qwen3.X models at 35B and 27B with 4-bit quantization were the turning point after two years of testing. Other commenters say local models still trail frontier models, and one reports a serious failure mode in Qwen 4 35B-A3B.",
+     "quote": {
+      "text": "Whenever I tried working with local models they were nowhere near the capability of frontier models and honestly my employer doesn't care if I spend a few hundred bucks a month extra.",
+      "who": "jascha_eng on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50807306"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+       "source": "hackernews",
+       "label": "Hacker News",
+       "title": "Local LLM development is here?",
+       "count": "516 points",
+       "date": "2026-12-08",
+       "heat": 0.792
+      }
+     ],
+     "heat": 0.792
+    },
+    {
+     "headline": "Inspect and LM Evaluation Harness remain the main open eval tools",
+     "body": "The UK AI Security Institute's Inspect framework has 3.6K stars and 559 open issues. EleutherAI's LM Evaluation Harness, for few-shot evaluation, has about 15K stars and 1,579 open issues, and lists a September 2026 plugins update for model backends. Both are heavily used and carry large maintenance backlogs.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+       "source": "github",
+       "label": "GitHub",
+       "title": "UKGovernmentBEIS/inspect_ai (3.6K stars) - 559 open issues",
+       "count": "3.6k stars",
+       "date": "2026-12-16",
+       "heat": 0.25
+      },
+      {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "source": "github",
+       "label": "GitHub",
+       "title": "EleutherAI/lm-evaluation-harness (15K stars) - 1579 open issues",
+       "count": "15k stars",
+       "date": "2026-12-21",
+       "heat": 0.75
+      }
+     ],
+     "heat": 0.75
+    }
+   ],
+   "patterns": [
+    "People trust hands-on, same-benchmark comparisons from individuals more than vendor claims.",
+    "Chance-level baselines are a common way for readers to spot broken results.",
+    "Local versus frontier model quality remains split, with the gap closing for some use cases."
+   ],
+   "watch": "Whether Qwen4-35B-A3B quantization comparisons expand to more formats like nvfp4 and whether the reported failure mode gets properly benchmarked.",
+   "pulse": [
+    0.0,
+    0.0,
+    0.0,
+    0.054,
+    0.107,
+    0.347,
+    0.587,
+    0.294,
+    0.0,
+    0.0,
+    0.0,
+    0.106,
+    0.212,
+    0.606,
+    1.0,
+    0.794,
+    0.688,
+    0.494,
+    0.23,
+    0.259,
+    0.129,
+    0.166,
+    0.643,
+    0.927,
+    0.585,
+    0.136,
+    0.0,
+    0.0,
+    0.147,
+    0.441
+   ],
+   "pulse_peak": "2026-12-06",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "2 items, 18,306 stars, 2,138 open issues/PRs"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 3,620 points, 1,413 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "6 threads, 2,471 upvotes, 500 comments"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "failed",
+     "detail": "timed out"
+    },
+    {
+     "source": "digg",
+     "label": "Digg",
+     "state": "failed",
+     "detail": "failed"
+    }
+   ],
+   "counts": {
+    "items": 20,
+    "sources": 3
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "ai-safety",
+   "name": "AI safety",
+   "query": "AI safety",
+   "status": "ok",
+   "summary": "AI safety moved from essays into policy this month, with Microsoft, California and the White House each proposing concrete oversight mechanisms. Pushback is growing too: critics say safety is being used to restrict open models, and an ex-Anthropic employee says the race to stay ahead undermines safety itself.",
+   "stories": [
+    {
+     "headline": "Microsoft asks Congress for mandatory frontier model testing and a halt power",
+     "body": "Microsoft published \"AI Safety Can't Wait\" and is asking Congress for legislation in the first half of 2027. It wants mandatory frontier-model evaluations and authority to halt dangerous releases. It also warns of unexpected agent coordination in what it calls \"neuralese\", without naming supporting experiments in the blog. Mustafa Suleyman supports the push, and the post drew curiosity on Hacker News about the term.",
+     "quote": {
+      "text": "I came here through coverage by pop biz news sites. Any more info on Nuralese? :D",
+      "who": "chanux on Hacker News",
+      "count": "",
+      "url": "https://news.ycombinator.com/item?id=50819103"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/owv04a3a",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Microsoft wants AI safety rules with an actual stop button",
+       "count": "52 posts",
+       "date": "2026-12-08",
+       "heat": 0.944
+      },
+      {
+       "url": "https://x.com/NikCharlebois/status/2130276209456025762",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      },
+      {
+       "url": "https://x.com/business/status/2130277472323162125",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.944
+    },
+    {
+     "headline": "Newsom signs order preparing California for AI safety laws",
+     "body": "Gavin Newsom signed an executive order directing state agencies to lay groundwork for new AI safety laws. These follow recommendations his administration released last month. The order points to independent oversight of powerful models, and earlier Politico coverage described emergency shutdown guidance, self-improvement monitoring and technical staffing changes. It is preparation, not an installed AI off switch.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/v6a08un3",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Newsom says he signed AI safety order, first comes the homework",
+       "count": "15 posts",
+       "date": "2026-12-11",
+       "heat": 0.5
+      },
+      {
+       "url": "https://x.com/CAgovernor/status/2131419957644931140",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      },
+      {
+       "url": "https://x.com/politico/status/2131357374933835844",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.5
+    },
+    {
+     "headline": "White House weighs industry-funded AI safety institute",
+     "body": "Politico reports the White House is reviewing a nonprofit that would set AI safety standards and assess advanced-model development and testing. The proposal calls for majority-independent governance and at least $200 million in funding commitments for 2027. That figure is a proposed requirement, not a settled commitment. Separately, Hakeem Jeffries reportedly pledged an AI safety push in the first 100 days if Democrats win the House, which critic Adam Thierer says risks expanding government power over speech and innovation.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/7jf8dehu",
+       "source": "digg",
+       "label": "Digg",
+       "title": "White House reportedly weighs an AI safety institute, with tech picking up the tab",
+       "count": "12 posts",
+       "date": "2026-12-12",
+       "heat": 0.278
+      },
+      {
+       "url": "https://x.com/politico/status/2131491394279584016",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      },
+      {
+       "url": "https://digg.com/ai/c7d7px33",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Jeffries pledges AI safety action in first 100 days if Democrats take House, TomorrowTgthr says",
+       "count": "10 posts",
+       "date": "2026-12-14",
+       "heat": 0.167
+      }
+     ],
+     "heat": 0.278
+    },
+    {
+     "headline": "Andrew Ng says safety is used as a weapon against open models",
+     "body": "Andrew Ng, speaking at Stanford, said AI safety has been used as a weapon against open-weight models (models whose trained parameters are public) in ways that have little to do with real safety. The quote spread widely on X. Some replies went further, calling \"safety\" a socially acceptable way to say power and control.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/cmohha9l",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Post quotes Andrew Ng: AI safety has been ‘used as a weapon’ against open-weight models",
+       "count": "21 posts",
+       "date": "2026-12-10",
+       "heat": 0.611
+      },
+      {
+       "url": "https://x.com/kevinnbass/status/2131080887161033043",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.611
+    },
+    {
+     "headline": "Ex-Anthropic employee says the race to lead undermines safety",
+     "body": "Shaya Zarkesh says he quit Anthropic months ago, partly because he doubted the world was better off for its existence. His public letter argues that believing a lab must stay ahead for safety's sake has accelerated the AI race and made cooperation harder. He credits Anthropic's safety work but wants rival labs to build trust, not just trade essays. Separately, a 60 Minutes preview of Dario Amodei drew backlash over his remarks about other executives.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/9wumnfd9",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Ex-Anthropic employee warns of AI safety’s must-win trap",
+       "count": "23 posts",
+       "date": "2026-12-01",
+       "heat": 0.722
+      },
+      {
+       "url": "https://x.com/shaya_zarkesh/status/2127832540467933197",
+       "source": "x",
+       "label": "X",
+       "title": "x.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      },
+      {
+       "url": "https://digg.com/tech/zj2wudry",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Dario Amodei’s 60 Minutes preview makes AI safety personal",
+       "count": "13 posts",
+       "date": "2026-12-10",
+       "heat": 0.389
+      }
+     ],
+     "heat": 0.722
+    }
+   ],
+   "patterns": [
+    "Safety is moving from research essays to legislation and institutions, with US state and federal proposals appearing in the same two weeks.",
+    "Shutdown authority and mandatory testing of frontier models keep coming up as the concrete asks.",
+    "Opinion splits on whether safety rules protect the public or entrench incumbents and restrict open models.",
+    "Even safety-focused labs are criticized for how competition shapes their own behavior."
+   ],
+   "watch": "Whether Microsoft's proposed 2027 legislation and the White House institute plan turn into actual bills or funded commitments.",
+   "pulse": [
+    0.0,
+    0.0,
+    0.027,
+    0.053,
+    0.027,
+    0.051,
+    0.102,
+    0.051,
+    0.175,
+    0.432,
+    0.485,
+    0.461,
+    0.457,
+    0.362,
+    0.137,
+    0.33,
+    0.78,
+    0.959,
+    1.0,
+    0.672,
+    0.256,
+    0.257,
+    0.529,
+    0.601,
+    0.337,
+    0.159,
+    0.148,
+    0.074,
+    0.0,
+    0.0
+   ],
+   "pulse_peak": "2026-12-10",
+   "coverage": [
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 181 points, 69 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 1,071 upvotes, 346 comments"
+    },
+    {
+     "source": "digg",
+     "label": "Digg",
+     "state": "ok",
+     "detail": "20 clusters, 383 posts, 290 authors"
+    },
+    {
+     "source": "jobs",
+     "label": "Jobs",
+     "state": "ok",
+     "detail": "2 open roles, 1 new in the L30"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "12 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "failed",
+     "detail": "timed out"
+    },
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "empty",
+     "detail": "nothing found"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 5
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  },
+  {
+   "id": "coding-agents",
+   "name": "Coding agents",
+   "query": "AI coding agents",
+   "status": "ok",
+   "summary": "Coding agents are moving from single products to an ecosystem: Google is letting paying subscribers plug Gemini into third-party agents, while the conversation shifts to evaluation, oversight and cost control. Developers share habits for keeping context lean and deciding what to review, and researchers warn that humans approving agent output can slip into autopilot.",
+   "stories": [
+    {
+     "headline": "Google lets AI Ultra subscribers use Gemini 4 in other agents",
+     "body": "Google's 30-day pilot, running through January 9, 2027, gives eligible personal AI Ultra subscribers Gemini access in seven third-party agents, including Amp, OpenCode, OpenClaw, Hermes Agent, omp and Pi. They share one monthly allowance that is separate from AI Studio, Antigravity and Gemini app quotas. Google warns that prompts, code context, tool calls and responses may be logged and used to improve its products. A GitHub thread on omp reads this as Google accepting third-party harnesses per application, with review.",
+     "quote": {
+      "text": "I believe Pi's example means that Google is now accepting 3rd-party harnesses per-application with review.",
+      "who": "shanoaice on GitHub",
+      "count": "13 votes",
+      "url": "https://github.com/can1357/oh-my-pi/issues/20891"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/eq3youal",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Google AI Ultra’s coding pilot: seven agents, one shared quota",
+       "count": "37 posts",
+       "date": "2026-12-09",
+       "heat": 0.955
+      },
+      {
+       "url": "https://digg.com/tech/95rodcj3",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Google says AI Ultra subscribers can take Gemini 4 to other coding agents",
+       "count": "7 posts",
+       "date": "2026-12-09",
+       "heat": 0.455
+      },
+      {
+       "url": "https://github.com/can1357/oh-my-pi/issues/20891",
+       "source": "github",
+       "label": "GitHub",
+       "title": "Question: Will omp support Google AI plan sign-in like upstream pi (PR 12614), or does it need its own Google-approved OAuth client?",
+       "count": "14 reactions",
+       "date": "2026-11-28",
+       "heat": 0.167
+      }
+     ],
+     "heat": 0.955
+    },
+    {
+     "headline": "Next.js tests show frontier models pass only 10-41% first try",
+     "body": "Next.js ran five frontier models through private, full-app coding tests and saw first-attempt pass rates of 10-41%. Nearly all apps built cleanly, but browser checks exposed layout, caching and navigation problems. The new suite is stricter than the old one, which allowed a pass within four attempts. Confidence intervals are wide and overlapping, so this is an early read.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/165fmcwz",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Next.js’ harder AI coding tests won’t settle for ‘it builds’",
+       "count": "6 posts",
+       "date": "2026-12-11",
+       "heat": 0.318
+      }
+     ],
+     "heat": 0.318
+    },
+    {
+     "headline": "Researchers warn agents can put human reviewers on autopilot",
+     "body": "A NeurIPS 2026 recap shared by @mmitchell_ai argues agents generate more activity than people can meaningfully inspect. The team proposes around 30 interventions, including dedicated review of irreversible actions, enforced breaks and practice without agents. It also flags the risk that exhausted approvals could become training feedback. Reddit developers describe the same tension in how much code they actually read.",
+     "quote": {
+      "text": "I test inputs and outputs. I ask it to explain the workings of a function. I occasionally check a test. That's it. And it kinda works until it doesn't.",
+      "who": "u/thepinkiwi on r/ChatGPTCoding",
+      "count": "9 upvotes",
+      "url": "https://reddit.com/r/ChatGPTCoding/comments/1yl8imk/do_you_actually_read_the_code_your_ai_agent/19u5d52su2uo1/"
+     },
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/y1j4c9p4",
+       "source": "digg",
+       "label": "Digg",
+       "title": "AI agents risk putting human overseers on autopilot, @mmitchell_ai warns",
+       "count": "3 posts",
+       "date": "2026-12-14",
+       "heat": 0.136
+      },
+      {
+       "url": "https://reddit.com/r/ChatGPTCoding/comments/1yl8imk/do_you_actually_read_the_code_your_ai_agent/19u5d52su2uo1/",
+       "source": "reddit",
+       "label": "Reddit",
+       "title": "reddit.com",
+       "count": "",
+       "date": "",
+       "heat": 0.0
+      }
+     ],
+     "heat": 0.136
+    },
+    {
+     "headline": "Thoughtful says its agents found a Node.js exploit path",
+     "body": "Thoughtful says its AI agents used a known libuv memory-corruption bug to get native code execution in an unmodified Node.js binary in under 30 hours. This was under laboratory conditions: it needed a cooperating application, externally managed memory limits and an intentionally added weakness. The company also reports crashes in a minimal application.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/p5c4nr1r",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Thoughtful says its AI agents achieved Node.js code execution in lab tests",
+       "count": "9 posts",
+       "date": "2026-12-10",
+       "heat": 0.773
+      }
+     ],
+     "heat": 0.773
+    },
+    {
+     "headline": "Stanford publishes its engineering AI agents course",
+     "body": "Stanford's Fall 2026 CS329Z: Engineering AI Agents has ended, and instructor Diyi Yang says slides, recordings and homework are public. Students built an agent harness and designed evaluation tasks. Most homework credit came from explaining agent behavior and design choices in oral quizzes, so understanding counted more than output.",
+     "quote": null,
+     "odds": null,
+     "sources": [
+      {
+       "url": "https://digg.com/ai/5my674sy",
+       "source": "digg",
+       "label": "Digg",
+       "title": "Stanford’s AI agents coursework is public, and students had to explain their homework",
+       "count": "20 posts",
+       "date": "2026-12-20",
+       "heat": 0.864
+      }
+     ],
+     "heat": 0.864
+    }
+   ],
+   "patterns": [
+    "Developers keep asking how to cut token costs, with lean instruction files and fresh sessions with short handoff notes as the common fixes.",
+    "Review is the open question: some skim diffs and read only risky parts, while researchers warn this breeds autopilot approval.",
+    "Builders keep writing their own harnesses, and Google's pilot shows vendors now courting those third-party tools.",
+    "Evaluation is getting stricter, as builds that compile often still fail in a real browser."
+   ],
+   "watch": "Whether Google extends or makes permanent the Gemini pilot for third-party agents after it ends on January 9, 2027.",
+   "pulse": [
+    0.075,
+    0.15,
+    0.075,
+    0.0,
+    0.085,
+    0.365,
+    0.475,
+    0.195,
+    0.291,
+    0.631,
+    0.389,
+    0.191,
+    0.584,
+    1.0,
+    0.813,
+    0.356,
+    0.466,
+    0.881,
+    0.834,
+    0.651,
+    0.642,
+    0.643,
+    0.847,
+    0.834,
+    0.688,
+    0.647,
+    0.4,
+    0.374,
+    0.384,
+    0.131
+   ],
+   "pulse_peak": "2026-12-05",
+   "coverage": [
+    {
+     "source": "github",
+     "label": "GitHub",
+     "state": "ok",
+     "detail": "3 items, 48 reactions, 54 comments"
+    },
+    {
+     "source": "hackernews",
+     "label": "Hacker News",
+     "state": "ok",
+     "detail": "12 stories, 76 points, 22 comments"
+    },
+    {
+     "source": "reddit",
+     "label": "Reddit",
+     "state": "ok",
+     "detail": "12 threads, 1,114 upvotes, 587 comments"
+    },
+    {
+     "source": "digg",
+     "label": "Digg",
+     "state": "ok",
+     "detail": "17 clusters, 165 posts, 113 authors"
+    },
+    {
+     "source": "techmeme",
+     "label": "Techmeme",
+     "state": "ok",
+     "detail": "3 headlines"
+    },
+    {
+     "source": "grounding",
+     "label": "Web",
+     "state": "failed",
+     "detail": "unreachable"
+    },
+    {
+     "source": "youtube",
+     "label": "YouTube",
+     "state": "failed",
+     "detail": "rate limited"
+    },
+    {
+     "source": "arxiv",
+     "label": "arXiv",
+     "state": "failed",
+     "detail": "timed out"
+    }
+   ],
+   "counts": {
+    "items": 40,
+    "sources": 5
+   },
+   "written_by": "claude",
+   "reading_minutes": 2
+  }
+ ],
+ "rising": {
+  "domain": "AI",
+  "outcome": "ok",
+  "weak_signal": null,
+  "items": [
+   {
+    "rank": 1,
+    "topic": "Anthropic Endgame AI Guardrails Enforced Law",
+    "momentum": "new-this-week",
+    "why": "1 evidence item on Hacker News generated 289 native interactions. Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "228 points"
+     }
+    ],
+    "comment": "Never going to happen. There are a dozen hardware vendors like HPE, Dell, etc that build out free-weights rigs for companies.\nAnthropic cannot stop that from happening and will get sued for...\" - ChicagoDave",
+    "evidence": [
+     "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    ],
+    "corroboration": 1
+   },
+   {
+    "rank": 2,
+    "topic": "Paradox reportedly makes AI",
+    "momentum": "building",
+    "why": "6 evidence items on Hacker News generated 244 native interactions. Paradox reportedly told employees that generative AI is mandatory, with staff expected to show where they use it and explain where they don’t. The company criticized the presentation’s…",
+    "sources": [
+     "Hacker News"
+    ],
+    "counts": [
+     {
+      "source": "hackernews",
+      "label": "Hacker News",
+      "count": "153 points"
+     }
+    ],
+    "comment": "I see no issue with this corporate policy, so long as it doesn't simultaneously pin the outcomes on the employees.\nWe will use AI more is an executive/strategic choice, and the employees roles...\" - maerF0x0",
+    "evidence": [
+     "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+     "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/",
+     "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/"
+    ],
+    "corroboration": 1
+   }
+  ]
+ }
+}
