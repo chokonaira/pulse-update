@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-23",
+ "latest": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "headline": "AI safety regulation gains momentum as agents spread",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 14
+  },
   {
    "date": "2026-12-23",
    "headline": "AI safety moves into law as agents open up",
