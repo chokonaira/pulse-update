@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-24",
+ "latest": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "headline": "States sue AI labs as Microsoft and Altman seek rules",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 15
+  },
   {
    "date": "2026-12-24",
    "headline": "AI safety regulation gains momentum as agents spread",
