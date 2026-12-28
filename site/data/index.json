@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-27",
+ "latest": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "headline": "AI safety disclosures and local models lead today's briefing",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 12
+  },
   {
    "date": "2026-12-27",
    "headline": "AI safety moves from promises into law and courts",
