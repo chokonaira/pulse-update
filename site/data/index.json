@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-29",
+ "latest": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "headline": "Lawmakers move on AI safety as coding agents face scrutiny",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 14
+  },
   {
    "date": "2026-12-29",
    "headline": "AI safety policy moves from essays to concrete rules",
