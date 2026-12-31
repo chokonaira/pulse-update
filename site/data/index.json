@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2026-12-30",
+ "latest": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "headline": "States sue AI labs as Congress prepares safety hearing",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 15
+  },
   {
    "date": "2026-12-30",
    "headline": "Lawmakers move on AI safety as coding agents face scrutiny",
