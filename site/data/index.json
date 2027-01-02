@@ -1,8 +1,18 @@
 {
  "schema": 1,
  "title": "Pulse",
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "headline": "AI safety rules arrive as agent tools multiply",
+   "topics": [
+    "AI evals",
+    "AI safety",
+    "Coding agents"
+   ],
+   "stories": 13
+  },
   {
    "date": "2027-01-01",
    "headline": "Regulators move on AI while agents face scrutiny",
